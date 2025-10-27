@@ -1,0 +1,72 @@
+
+.tweetcard {
+    margin-top: 2rem;
+    margin-left: 6rem;
+    height: fit-content;
+    max-width: 456px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    border-style: solid;
+    border-color: grey;
+    border-width: 1px;
+
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+}
+
+.user {
+    display: flex;
+}
+
+.pfp {
+    height: fit-content;
+    width: fit-content;
+    background-color: aqua;
+}
+
+.pfp img {
+    height: 40px;
+    width: 40px;
+    object-fit: cover;
+    display: flex;
+    border-radius: 50%;
+}
+
+.name {
+    display: flex;
+    justify-content: left;
+    flex-direction: column;
+    padding-left: .5rem;
+    align-items: start;
+
+}
+
+.perr {
+    font-weight: 600;
+    color: black;
+}
+
+.username {
+    color: grey;
+}
+
+
+.tweet-text {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: left;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-bottom: 1rem;
+}
+
+.tweet-text p {
+    color: black;
+}
