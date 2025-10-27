@@ -1,4 +1,4 @@
-import "./FeatureCard.css";
+import "./featureCard.css";
 
 function FeatureCard({ name, description }) {
   return (
